@@ -43,12 +43,12 @@ Open the app at the URL shown in your terminal.
 
 ## Demo
 
-Add your deployed URL here after publishing (Vercel/Netlify):
+Published URL (Vercel):
 
 ```
-https://your-demo-url
+https://project2-two-zeta.vercel.app/
 ```
 
 ## Notes for Future API Integration
 
-The app already uses async thunks and a service layer (`src/services/api`) to emulate network requests. Replace the fake API calls with real endpoints when the backend is ready.
+The app already uses async thunks and a service layer (`src/services/api`) to emulate network requests.
